@@ -181,7 +181,7 @@ lien : https://lucid.app/lucidchart/2ce4a1c7-e525-4e06-801a-d32d79306380/edit?vi
 lien :https://lucid.app/lucidchart/c9c11f34-76d6-4ce8-98fc-998f805d7c41/edit?viewport_loc=-2094%2C-7%2C7190%2C3805%2Cpage1&invitationId=inv_dc9db37a-3777-4e65-8e50-f75b1fc7dbdf
 
 ## 13. Diagramme des composantes
- lien :
+ lien : https://lucid.app/lucidchart/02f80354-b904-427b-b788-25e5fb20e29a/edit?viewport_loc=-483%2C1%2C3968%2C2100%2Cpage1&invitationId=inv_64e2a43e-9d75-4878-8478-7c0a8ceb6ca6
 
 ## Diagramme de déploiement — Équipements nécessaires
 
