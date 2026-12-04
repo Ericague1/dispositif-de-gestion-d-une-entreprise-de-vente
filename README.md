@@ -179,3 +179,76 @@ lien : https://lucid.app/lucidchart/2ce4a1c7-e525-4e06-801a-d32d79306380/edit?vi
 ## 13. Diagramme d'activité pour  la gestion d’une commande fournisseur
 
 lien :https://lucid.app/lucidchart/c9c11f34-76d6-4ce8-98fc-998f805d7c41/edit?viewport_loc=-2094%2C-7%2C7190%2C3805%2Cpage1&invitationId=inv_dc9db37a-3777-4e65-8e50-f75b1fc7dbdf
+
+## 13. Diagramme des composantes
+ lien :
+
+## Diagramme de déploiement — Équipements nécessaires
+
+Le cahier des charges ne demande pas de dessiner un diagramme de déploiement UML formel. Il demande de répondre à la question suivante : **quels sont les équipements nécessaires pour déployer le dispositif ?** Cette section présente donc une réponse textuelle structurée, avec un tableau récapitulatif des équipements, leur rôle et leurs caractéristiques minimales.
+
+---
+
+### 1. Principe général
+
+Le dispositif est une **application web** accessible depuis un navigateur. Les postes clients n'ont donc pas besoin d'installer de logiciel lourd : ils se connectent au serveur d'application via le réseau local. Le serveur d'application communique avec le serveur de base de données, qui stocke l'ensemble des données de l'entreprise.
+
+Cette architecture présente trois avantages : elle est **simple à déployer**, elle **centralise les données** et elle **facilite les sauvegardes**.
+
+---
+
+### 2. Équipements côté utilisateurs
+
+| Équipement | Rôle | Quantité indicative |
+|------------|------|:-------------------:|
+| Postes de travail pour le service Commercial | Saisie des ventes, gestion des clients, génération des factures | 1 à 3 |
+| Postes de travail pour le Magasin | Gestion des produits, suivi des stocks, réception des commandes | 1 à 2 |
+| Postes de travail pour la Comptabilité | Enregistrement des paiements, suivi des factures impayées | 1 à 2 |
+| Postes de travail pour la Direction Générale | Consultation des rapports et des tableaux de bord | 1 |
+| Postes de travail pour les RH et les Achats | Gestion des employés, des fournisseurs et des commandes | 1 à 2 |
+| Navigateur web à jour (Chrome, Firefox, Edge) | Accès à l'application | Sur chaque poste |
+
+---
+
+### 3. Équipements côté serveur
+
+| Équipement | Rôle | Caractéristiques minimales |
+|------------|------|----------------------------|
+| Serveur d'application | Héberge l'application web et les modules métier | 4 cœurs, 8 Go RAM, 100 Go disque |
+| Serveur de base de données | Héberge MySQL et stocke toutes les données | 4 cœurs, 16 Go RAM, 500 Go SSD |
+| Système d'exploitation serveur | Linux (Ubuntu Server, Debian) ou Windows Server | Version LTS |
+| Onduleur | Protège les serveurs contre les coupures de courant | Autonomie 30 minutes minimum |
+
+---
+
+### 4. Équipements réseau
+
+| Équipement | Rôle |
+|------------|------|
+| Switch réseau | Relie les postes clients aux serveurs |
+| Routeur | Accès Internet si nécessaire |
+| Câblage Ethernet ou borne Wi-Fi | Connexion des postes au réseau |
+| Pare-feu | Sécurise l'accès au système depuis l'extérieur |
+
+---
+
+### 5. Équipements de sauvegarde et de sécurité
+
+| Équipement | Rôle |
+|------------|------|
+| Disque externe ou NAS | Sauvegarde quotidienne de la base de données |
+| Logiciel de sauvegarde | Automatisation des sauvegardes planifiées |
+| Antivirus | Protection des postes clients et des serveurs |
+| Système de journalisation | Traçabilité des actions des utilisateurs |
+
+---
+
+### 6. Disposition logique des équipements
+
+Les postes clients accèdent à l'application via un navigateur web et le réseau local. Le serveur d'application héberge les modules métier (gestion des clients, des ventes, des stocks, facturation, comptabilité) et communique avec le serveur de base de données. Le serveur de base de données stocke l'ensemble des données et reçoit les sauvegardes quotidiennes. Un onduleur protège les deux serveurs contre les coupures de courant.
+
+```text
+[Postes clients] ──► [Switch réseau] ──► [Serveur d'application] ──► [Serveur de base de données]
+                                                │                              │
+                                                ▼                              ▼
+                                          [Pare-feu]                    [Sauvegarde NAS]
