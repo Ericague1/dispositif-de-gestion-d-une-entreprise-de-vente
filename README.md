@@ -1,9 +1,8 @@
 # Diagramme de cas d'utilisation — AFRICA BUSINESS SARL
-
-> **Projet :** Informatisation de la gestion d'AFRICA BUSINESS SARL  
-> **Livrable :** Modélisation UML — Section 1.3.2  
-> **Auteur :** Eric AGUE  
-> **Discipline :** Génie logiciel
+ **Projet :** Informatisation de la gestion d'AFRICA BUSINESS SARL  
+ **Livrable :** Modélisation UML — Section 1.3.2  
+ **Auteur :** Eric AGUE  
+ **Discipline :** Génie logiciel
 
 
 
