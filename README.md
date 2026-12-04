@@ -170,3 +170,12 @@ Le diagramme de classes compte **12 classes**, **10 relations** (dont **2 compos
 ## 10. Diagramme de séquence
 
 lien : https://lucid.app/lucidchart/bff5c30b-260c-41b6-b287-9d6612fcca64/edit?viewport_loc=-23%2C-674%2C2041%2C1080%2Cpage1&invitationId=inv_5ff67929-09c4-456d-88e1-b057ba59df09
+
+## 11. Diagramme d'activité pour  l’approvisionnement des produits
+lien :
+
+## 12. Diagramme d'activité pour  l’enregistrement d’un paiement
+lien :
+## 13. Diagramme d'activité pour  la gestion d’une commande fournisseur
+
+lien :
