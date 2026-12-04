@@ -163,7 +163,7 @@ Le tableau ci-dessous met en correspondance les règles de gestion énoncées da
 
 Le diagramme de classes compte **12 classes**, **10 relations** (dont **2 compositions**) et couvre l'ensemble des règles de gestion du cahier des charges. Il constitue la base directe de la conception de la base de données relationnelle et de l'implémentation des modules métier.
 
-> **Suite du projet.** Le prochain livrable portera sur le **diagramme de séquence** (scénario de vente des 2 ordinateurs et 3 souris), puis sur les **diagrammes d'activité**, de **composants** et de **déploiement**.
+
 
 ---
 
