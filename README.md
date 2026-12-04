@@ -172,10 +172,10 @@ Le diagramme de classes compte **12 classes**, **10 relations** (dont **2 compos
 lien : https://lucid.app/lucidchart/bff5c30b-260c-41b6-b287-9d6612fcca64/edit?viewport_loc=-23%2C-674%2C2041%2C1080%2Cpage1&invitationId=inv_5ff67929-09c4-456d-88e1-b057ba59df09
 
 ## 11. Diagramme d'activité pour  l’approvisionnement des produits
-lien :
+lien : https://lucid.app/lucidchart/1b9676f3-034c-407f-8167-31576e2d073e/edit?viewport_loc=-3647%2C2%2C8624%2C3680%2Cpage1&invitationId=inv_8ca7da55-dbec-4d2c-9920-7abcedcc100d
 
 ## 12. Diagramme d'activité pour  l’enregistrement d’un paiement
-lien :
+lien : https://lucid.app/lucidchart/2ce4a1c7-e525-4e06-801a-d32d79306380/edit?viewport_loc=-3561%2C-1008%2C7980%2C3405%2Cpage1&invitationId=inv_80aab12d-a4a5-41b0-88a8-48e85a592a4d
 ## 13. Diagramme d'activité pour  la gestion d’une commande fournisseur
 
-lien :
+lien :https://lucid.app/lucidchart/c9c11f34-76d6-4ce8-98fc-998f805d7c41/edit?viewport_loc=-2094%2C-7%2C7190%2C3805%2Cpage1&invitationId=inv_dc9db37a-3777-4e65-8e50-f75b1fc7dbdf
