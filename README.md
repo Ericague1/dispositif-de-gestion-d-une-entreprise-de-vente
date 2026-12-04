@@ -168,6 +168,7 @@ Le tableau ci-dessous met en correspondance les règles de gestion énoncées da
 | Chaque employé possède un compte pour se connecter | Association `Employe (1) — (1) Utilisateur` |
 | Un employé appartient à un service | Association `Employe (1..*) — (1) Service` |
 
+
 > 💡 **Cohérence.** Chaque règle du cahier des charges trouve une traduction directe dans le diagramme. Aucune règle n'a été laissée de côté, et aucune classe n'a été ajoutée sans justification métier.
 
 ---
