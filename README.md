@@ -183,7 +183,7 @@ Le tableau ci-dessous met en correspondance les règles de gestion énoncées da
 
 > **Cohérence.** Chaque règle du cahier des charges trouve une traduction directe dans le diagramme. Aucune règle n'a été laissée de côté, et aucune classe n'a été ajoutée sans justification métier.
 
----
+-
 
 ## 9. Synthèse du diagramme de classes
 
