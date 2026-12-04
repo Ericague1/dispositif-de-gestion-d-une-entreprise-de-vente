@@ -1,12 +1,11 @@
 # Diagramme de cas d'utilisation — AFRICA BUSINESS SARL
- **Projet :** Informatisation de la gestion d'AFRICA BUSINESS SARL  
- **Livrable :** Modélisation UML — Section 1.3.2  
- **Auteur :** Eric AGUE  
- **Discipline :** Génie logiciel
 
+**Projet :** Informatisation de la gestion d'AFRICA BUSINESS SARL  
+**Livrable :** Modélisation UML — Section 1.3.2  
+**Auteur :** Eric AGUE  
+**Discipline :** Génie logiciel
 
-
-
+---
 
 ## 1. Tableau des fonctionnalités attendues
 
@@ -44,56 +43,28 @@ Deux relations sont candidates : `<<include>>` et `<<extend>>`. Il faut choisir 
 
 **Réponse retenue : relation `<<include>>`.**
 
- **Justification.** Dans le scénario décrit par l'entreprise, chaque vente validée donne **obligatoirement** lieu à une facture. La génération de la facture n'est pas une option, elle fait partie du processus normal de vente. Le cas « Enregistrer une vente » inclut donc systématiquement le cas « Gérer une facture ». On utilise `<<include>>` lorsque le cas inclus est **obligatoire** et fait partie du comportement de base.
+**Justification.** Dans le scénario décrit par l'entreprise, chaque vente validée donne **obligatoirement** lieu à une facture. La génération de la facture n'est pas une option, elle fait partie du processus normal de vente. Le cas « Enregistrer une vente » inclut donc systématiquement le cas « Gérer une facture ». On utilise `<<include>>` lorsque le cas inclus est **obligatoire** et fait partie du comportement de base.
 
- La relation `<<extend>>` serait utilisée si la facture n'était générée que dans certains cas particuliers (par exemple, seulement à la demande du client ou seulement au-delà d'un certain montant). Ce n'est pas le cas ici.
+La relation `<<extend>>` serait utilisée si la facture n'était générée que dans certains cas particuliers (par exemple, seulement à la demande du client ou seulement au-delà d'un certain montant). Ce n'est pas le cas ici.
 
 **Schéma de la relation :**
 
 ```text
 Enregistrer une vente  ──<<include>>──▶  Gérer une facture
 Enregistrer une vente  ──<<include>>──▶  Vérifier la disponibilité en stock
+```
 
+---
 
+## 3. Liens des diagrammes
 
-## Lien du diagramme de cas d'utilisation : 
-https://mcp-embed.lucid.app/lucidchart/afc7a7a2-73d8-4c77-9f07-0d29709b52ca/edit?viewport_loc=-100%2C309%2C5377%2C2846%2Cpage1&invitationId=inv_74812792-46f6-4b13-a1c9-8b19e225f9b4
+### Diagramme de cas d'utilisation
 
-## Lien du diagramme de classe : 
+[Ouvrir le diagramme de cas d'utilisation dans Lucid](https://mcp-embed.lucid.app/lucidchart/afc7a7a2-73d8-4c77-9f07-0d29709b52ca/edit?viewport_loc=-100%2C309%2C5377%2C2846%2Cpage1&invitationId=inv_74812792-46f6-4b13-a1c9-8b19e225f9b4)
 
-https://lucid.app/lucidchart/1a63d77a-39ff-4bda-81e0-14df4dfde7e9/edit?viewport_loc=-444%2C1056%2C5768%2C3053%2Cpage1&invitationId=inv_5f74c7a9-e4f3-44eb-8a02-5b5d5cb97a56
+### Diagramme de classe
 
-
-
-## 1. 
-
-Le diagramme de classes constitue le cœur de la modélisation orientée objet du système de gestion d'AFRICA BUSINESS SARL. Il décrit les **12 classes** identifiées à partir du cahier des charges, leurs **attributs**, leurs **méthodes**, ainsi que les **associations**, **multiplicités** et **compositions** qui les relient.
-
-Ce diagramme servira directement de base pour la conception de la base de données relationnelle (MCD, MLD, MPD) et pour l'implémentation des modules métier de l'application.
-
-  **Principe directeur.** Chaque classe correspond à une entité métier manipulée par l'entreprise : un client, un produit, une vente, une facture, un employé, etc. Les relations traduisent les règles de gestion énoncées dans le cahier des charges.
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 3. Liens vers les diagrammes Lucidchart
-
-**Lien du diagramme de cas d'utilisation :**
-
-https://mcp-embed.lucid.app/lucidchart/afc7a7a2-73d8-4c77-9f07-0d29709b52ca/edit?viewport_loc=-100%2C309%2C5377%2C2846%2Cpage1&invitationId=inv_74812792-46f6-4b13-a1c9-8b19e225f9b4
-
-**Lien du diagramme de classe :**
-
-https://lucid.app/lucidchart/1a63d77a-39ff-4bda-81e0-14df4dfde7e9/edit?viewport_loc=-444%2C1056%2C5768%2C3053%2Cpage1&invitationId=inv_5f74c7a9-e4f3-44eb-8a02-5b5d5cb97a56
+[Ouvrir le diagramme de classe dans Lucid](https://lucid.app/lucidchart/1a63d77a-39ff-4bda-81e0-14df4dfde7e9/edit?viewport_loc=-444%2C1056%2C5768%2C3053%2Cpage1&invitationId=inv_5f74c7a9-e4f3-44eb-8a02-5b5d5cb97a56)
 
 ---
 
@@ -155,13 +126,16 @@ Le tableau ci-dessous liste les **10 relations** du diagramme, avec leur type, l
 
 Deux relations du diagramme sont des **compositions** et non de simples associations : la relation entre **Vente** et **LigneVente**, et la relation entre **CommandeFournisseur** et **LigneCommande**.
 
-**Composition entre Vente et LigneVente.**  
+**Composition entre Vente et LigneVente.**
+
 Une ligne de vente n'a aucune existence propre en dehors de la vente à laquelle elle appartient. Si la vente est supprimée, ses lignes disparaissent également. C'est la définition même de la composition : le conteneur (Vente) contrôle le cycle de vie du contenu (LigneVente). On utilise donc le losange plein du côté de la Vente, avec la syntaxe `*--` en PlantUML.
 
-**Composition entre CommandeFournisseur et LigneCommande.**  
+**Composition entre CommandeFournisseur et LigneCommande.**
+
 Le raisonnement est identique. Une ligne de commande fournisseur n'existe que rattachée à une commande fournisseur. Si la commande est annulée ou supprimée, ses lignes le sont aussi. Le losange plein est placé du côté de la CommandeFournisseur.
 
-**Pourquoi pas une simple association ?**  
+**Pourquoi pas une simple association ?**
+
 Une association simple (`--`) aurait signifié que la ligne peut exister indépendamment de son entête, ce qui n'est pas le cas ici. La composition traduit fidèlement la règle de gestion : « une ligne n'existe pas sans son entête ».
 
 ---
@@ -183,7 +157,7 @@ Le tableau ci-dessous met en correspondance les règles de gestion énoncées da
 
 > **Cohérence.** Chaque règle du cahier des charges trouve une traduction directe dans le diagramme. Aucune règle n'a été laissée de côté, et aucune classe n'a été ajoutée sans justification métier.
 
--
+---
 
 ## 9. Synthèse du diagramme de classes
 
@@ -194,16 +168,3 @@ Le diagramme de classes compte **12 classes**, **10 relations** (dont **2 compos
 ---
 
 ## 10. Diagramme de séquence
-
-*(Cette section est à compléter avec le diagramme de séquence, une fois celui-ci produit.)*
-
----
-
-<div align="center">
-
-**AFRICA BUSINESS SARL — Projet de génie logiciel**  
-*Livrable 2 — Modélisation UML*  
-Réalisé par **Eric AGUE** — Année académique 2025–2026
-
-</div>
-```
