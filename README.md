@@ -256,7 +256,6 @@ Les postes clients accèdent à l'application via un navigateur web et le résea
 
 ### Le MCD
 
-
 LIEN :https://lucid.app/lucidchart/7255b3cc-8340-4a7e-9dad-8fded4fa6b9f/edit?viewport_loc=-1017%2C-5%2C6434%2C3405%2Cpage1&invitationId=inv_144fca6c-b463-4f7b-be88-3a4ac94e4873
 
 
