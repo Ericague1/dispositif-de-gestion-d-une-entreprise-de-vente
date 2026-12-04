@@ -57,3 +57,7 @@ Enregistrer une vente  ──<<include>>──▶  Vérifier la disponibilité e
 
 
 ## Lien du diagramme de cas d'utilisation : 
+https://mcp-embed.lucid.app/lucidchart/afc7a7a2-73d8-4c77-9f07-0d29709b52ca/edit?viewport_loc=-100%2C309%2C5377%2C2846%2Cpage1&invitationId=inv_74812792-46f6-4b13-a1c9-8b19e225f9b4
+
+## Lien du diagramme de classe : 
+
