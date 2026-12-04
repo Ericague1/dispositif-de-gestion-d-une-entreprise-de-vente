@@ -5,19 +5,9 @@
 > **Auteur :** Eric AGUE  
 > **Discipline :** Génie logiciel
 
----
 
-## Table des matières
 
-1. [Tableau des fonctionnalités attendues](#1-tableau-des-fonctionnalités-attendues)
-2. [Relations UML entre « Enregistrer une vente » et « Gérer une facture »](#2-relations-uml-entre-enregistrer-une-vente-et-gérer-une-facture)
-3. [Diagramme de cas d'utilisation](#3-diagramme-de-cas-dutilisation)
-4. [Description des acteurs](#4-description-des-acteurs)
-5. [Description des cas d'utilisation](#5-description-des-cas-dutilisation)
-6. [Justification des relations `<<include>>`](#6-justification-des-relations-include)
-7. [Matrice acteur / cas d'utilisation](#7-matrice-acteur--cas-dutilisation)
 
----
 
 ## 1. Tableau des fonctionnalités attendues
 
