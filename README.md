@@ -64,25 +64,6 @@ https://mcp-embed.lucid.app/lucidchart/afc7a7a2-73d8-4c77-9f07-0d29709b52ca/edit
 https://lucid.app/lucidchart/1a63d77a-39ff-4bda-81e0-14df4dfde7e9/edit?viewport_loc=-444%2C1056%2C5768%2C3053%2Cpage1&invitationId=inv_5f74c7a9-e4f3-44eb-8a02-5b5d5cb97a56
 
 
-# Diagramme de classes — AFRICA BUSINESS SARL
-
-> **Projet :** Informatisation de la gestion d'AFRICA BUSINESS SARL  
-> **Livrable :** Modélisation UML — Section 1.3.2  
-> **Auteur :** Eric AGUE  
-> **Discipline :** Génie logiciel
-
----
-
-## Table des matières
-
-1. [Présentation générale](#1-présentation-générale)
-2. [Liste des classes et de leurs membres](#2-liste-des-classes-et-de-leurs-membres)
-3. [Tableau des relations](#3-tableau-des-relations)
-4. [Justification des compositions](#4-justification-des-compositions)
-5. [Règles de gestion traduites en UML](#5-règles-de-gestion-traduites-en-uml)
-6. [Synthèse](#6-synthèse)
-
----
 
 ## 1. 
 
